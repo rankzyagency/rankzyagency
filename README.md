@@ -1,16 +1,15 @@
-## Hi there 👋
+# Rankzy — Link Building & SEO Agency
 
-<!--
-**rankzyagency/rankzyagency** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Rankzy helps brands and agencies earn relevant, editorial links through guest posting, niche edits, local SEO, and content writing.
 
-Here are some ideas to get you started:
+## What we focus on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Publisher vetting: real traffic, topical relevance, and natural outbound links
+- Anchor text matched to the destination page, never forced
+- Monthly checks for live links and referring-domain growth
+
+## December 2026 update
+
+We published a short, practical checklist on vetting publishers before outreach and keeping link records clean into 2027.
+
+Learn more: [rankzy.net](https://rankzy.net/)
